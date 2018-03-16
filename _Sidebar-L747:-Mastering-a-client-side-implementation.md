@@ -1,1 +1,5 @@
 * [A1. Introduction to Client Side Personalization](https://github.com/adobe-target/clientside/wiki/A1.-Introduction-to-Client-Side-Personalization)
+* [A2. Download and run the sample react app](https://github.com/adobe-target/clientside/wiki/A2.-Download-and-run-the-sample-react-app)
+* [A3. Deploy Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-Adobe-Launch)
+* [A4. Implement Adobe Target](https://github.com/adobe-target/clientside/wiki/A4.-Implement-Adobe-Target)
+* [A5. Troubleshoot with Adobe Experience Cloud Debugger](https://github.com/adobe-target/clientside/wiki/A5.-Troubleshoot-with-Adobe-Experience-Cloud-Debugger)
