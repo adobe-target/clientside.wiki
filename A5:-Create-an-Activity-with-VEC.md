@@ -25,6 +25,18 @@ _** !!! Load Unsafe Scripts**_
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec8.png)
 
 ## Step 4: Create an Experience
-Now that BumbleBee Site was loaded in
+Now, that BumbleBee Site was loaded in VEC, you should be able to customize a new Experience.
+Scroll a little, and click on BumbleBee title, then select `Edit Text/HTML`.
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec9.png)
+
+* Change text to `Promotion!!! Get 20% off any BumbleBee toy `
+* Add a background color to your text, I've choose red :) 
+* Click on blue `Next` button
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec10.png)
+
+## Step 5: Create and add a customized Audience
+To target a specific group of users, we'll create a specific Audience.
+
+
 
 
