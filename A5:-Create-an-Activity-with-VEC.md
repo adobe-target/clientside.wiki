@@ -16,7 +16,7 @@ Click on the 'Target' card. You will now be taken to the Target user interface.
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec4.png)
  
 * Select the 'Visual' option
-* Copy url of your localhost application from home path(_http://localhost:3000/#/home_) and then click `Next`
+* Copy url of your localhost application from home path(_http://localhost:3000/#/home_) and paste it into `Activity Url` input, after that click the blue `Next` button
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec6.png)
 
 _** !!! Load Unsafe Scripts**_
@@ -24,6 +24,7 @@ _** !!! Load Unsafe Scripts**_
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec7.png)
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec8.png)
 
-## Step 4:
+## Step 4: Create an Experience
+Now that BumbleBee Site was loaded in
 
 
