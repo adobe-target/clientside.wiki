@@ -57,7 +57,31 @@ Your experience will be showed only when users will be on `home` page.
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec15.png)
 * Compose your second Rule so that it will check if `target-global-mbox` param `accountId` equals to your number `XX`
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec16.png)
+* Click on blue `Save` button from right upper corner of popup create dialog
 
+
+* Select your audience from the list of available audiences: `target-audience+XX` - _XX is your number _
+* Click on blue `Done` button
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec17.png)
+
+## Step 6: Save your Activity
+Now your Activity configuration screen should look like this:
+* Click on the left upper corner `Untitled Activity` and rename your activity to `L747-activity+XX` - _XX is your number _
+* Click on blue `Next` button
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec18.png)
+
+## Step 7: Set up Goal Metric
+* Choose `Conversion` as measure
+* Choose `Viewed an mbox` as goal
+* Choose `**any mbox**`
+* Click on blue `Save&Close` button
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec19.png)
+
+## Step 8: Activate your Activity
+Your activity is saved and you need to activate it.
+* Find your activity from the list of Activities, by your XX number.
+* Go mouse over it and click on `Play` icon button to activate it
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec20.png)
 
 
 
