@@ -36,7 +36,21 @@ Scroll a little, and click on BumbleBee title, then select `Edit Text/HTML`.
 
 ## Step 5: Create and add a customized Audience
 To target a specific group of users, we'll create a specific Audience.
+* Click on 3 dots button from `All Visitors` box and choose `Replace Audience` 
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec11.png)
+* Click on `+ Create Audience` button
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec12.png)
 
+Now you are on `Create Audience` Form:
+* Check `Save to Audience Library` option
+* Give your audience a name, like `target-audience+XX` - _XX is your number_
+* Click on `+ Add Rule` button 
+* Choose `Site Pages` option
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec13.png)
+
+Your experience will be showed only when users will be on `home` page.
+* Compose your Target Rule so that it will check if Current Page Hash Fragment contains `home`
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec14.png)
 
 
 
