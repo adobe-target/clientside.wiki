@@ -49,8 +49,16 @@ Now you are on `Create Audience` Form:
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec13.png)
 
 Your experience will be showed only when users will be on `home` page.
-* Compose your Target Rule so that it will check if Current Page Hash Fragment contains `home`
+* Compose your first Rule so that it will check if Current Page Hash Fragment contains `home`
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec14.png)
+
+* Click on `Add Rule` button
+* Choose `Custom` rule type option
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec15.png)
+* Compose your second Rule so that it will check if `target-global-mbox` param `accountId` equals to your number `XX`
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec16.png)
+
+
 
 
 
