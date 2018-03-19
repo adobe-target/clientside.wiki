@@ -83,6 +83,11 @@ Your activity is saved and you need to activate it.
 * Go mouse over it and click on `Play` icon button to activate it
 ![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec20.png)
 
+## Step 9: Verify your AB Test
+* Go to http://localhost:3000/#/home in your browser or refresh the page if you already have it open.
+* You should now be seeing your experience.
+
+
 
 
 
