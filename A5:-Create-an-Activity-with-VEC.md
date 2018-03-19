@@ -1,4 +1,4 @@
-# Author an Unique Experience with Visual Experience Composer
+# Author a Unique Experience with Visual Experience Composer
 ## Step 1: Log in to Experience Cloud
 * Go to http://marketing.adobe.com/
 * Click on `Sign in with an Adobe Id`
