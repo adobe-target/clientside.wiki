@@ -2,5 +2,28 @@
 ## Step 1: Log in to Experience Cloud
 * Go to http://marketing.adobe.com/
 * Click on `Sign in with an Adobe Id`
-* Use login and password from the sheet that you have on the table
+* Type the username and password provided on the sheet.
+
+## Step 2: Enter into VEC
+Click on the 9 dots from the right corner from menu bar and choose Target.
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec2.png)
+
+Click on the 'Target' card. You will now be taken to the Target user interface.
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec3.png)
+
+## Step 3: Create an Experience Targeting (XT) Activity
+* Click the blue 'Create Activity' button and then select Experience Targeting.
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec4.png)
  
+* Select the 'Visual' option
+* Copy url of your localhost application from home path(_http://localhost:3000/#/home_) and then click `Next`
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec6.png)
+
+_** !!! Load Unsafe Scripts**_
+* If you see a `security notification` while loading your localhost page, please click on it and select `Load Unsafe Scripts`. These scripts needs to be loaded in order to do visual authoring over your site.
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec7.png)
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/a5-vec8.png)
+
+## Step 4:
+
+
