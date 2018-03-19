@@ -1,0 +1,1 @@
+![](https://github.com/adobe-target/summit-wiki-img/blob/master/2018-L747/Affiliate_728x90.png)
