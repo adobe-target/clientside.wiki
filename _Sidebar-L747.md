@@ -3,4 +3,5 @@
 ### [A2. Download and run the sample react app](https://github.com/adobe-target/clientside/wiki/A2.-Download-and-run-the-sample-react-app)
 ### [A3. Deploy Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-Adobe-Launch)
 ### [A4. Implement Adobe Target](https://github.com/adobe-target/clientside/wiki/A4.-Implement-Adobe-Target)
-### [A5. Troubleshoot with Adobe Experience Cloud Debugger](https://github.com/adobe-target/clientside/wiki/A5.-Troubleshoot-with-Adobe-Experience-Cloud-Debugger)
+### [A5. Visual Experience Composer and SPA Websites](https://github.com/adobe-target/clientside/wiki/A5.-VEC-and-SPA-Websites)
+### [A6. Troubleshoot with Adobe Experience Cloud Debugger](https://github.com/adobe-target/clientside/wiki/A6.-Troubleshoot-with-Adobe-Experience-Cloud-Debugger)
