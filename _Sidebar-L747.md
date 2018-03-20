@@ -2,7 +2,7 @@
 
 [A1. Introduction](https://github.com/adobe-target/clientside/wiki/A1.-Introduction-to-Client-Side-Personalization)
 
-[A2. Download and run the React app](https://github.com/adobe-target/clientside/wiki/A2.-Download-and-Run-the-React-App)
+[A2. Download the React app](https://github.com/adobe-target/clientside/wiki/A2.-Download-and-Run-the-React-App)
 
 [A3. Deploy AT.js using Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-Adobe-Launch)
 
