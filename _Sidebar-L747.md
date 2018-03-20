@@ -1,5 +1,4 @@
 ## Client Side Lab
-[L747: Client Side Lab](https://github.com/adobe-target/clientside/wiki/L747:-Client-Side-Personalization-Lab-at-Adobe-Summit-2018)
 
 [A1. Introduction](https://github.com/adobe-target/clientside/wiki/A1.-Introduction-to-Client-Side-Personalization)
 
