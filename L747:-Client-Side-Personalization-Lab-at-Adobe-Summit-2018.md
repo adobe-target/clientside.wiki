@@ -8,4 +8,4 @@ In this hands-on lab:
 * Learn about AT.js client side APIs
 * Troubleshoot your client-side implementation using Adobe Experience Cloud Debugger
 
--> # [Get Started](https://github.com/adobe-target/clientside/wiki/A1.-Introduction-to-Client-Side-Personalization). <-
+-> [Get Started](https://github.com/adobe-target/clientside/wiki/A1.-Introduction-to-Client-Side-Personalization). <-
