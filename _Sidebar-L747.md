@@ -4,7 +4,7 @@
 
 [A2. Download the React app](https://github.com/adobe-target/clientside/wiki/A2.-Download-and-Run-the-React-App)
 
-[A3. Deploy AT.js using Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-Adobe-Launch)
+[A3. Deploy AT.js using Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-AT.js-using-Adobe-Launch)
 
 [A4. Personalize an SPA using Target](https://github.com/adobe-target/clientside/wiki/A4.-Personalize-Single-Page-Applications-using-Target)
 
