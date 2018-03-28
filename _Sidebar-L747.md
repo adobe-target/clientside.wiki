@@ -6,7 +6,7 @@
 
 [A3. Deploy AT.js using Adobe Launch](https://github.com/adobe-target/clientside/wiki/A3.-Deploy-AT.js-using-Adobe-Launch)
 
-[A4. Personalize a SPA using Target](https://github.com/adobe-target/clientside/wiki/A4.-Personalize-Single-Page-Applications-using-Target)
+[A4. Personalize a React Website using Target](https://github.com/adobe-target/clientside/wiki/A4.-Personalize-Single-Page-Applications-using-Target)
 
 [A5. Visual Experience Composer and SPA Websites](https://github.com/adobe-target/clientside/wiki/A5.-VEC-and-SPA-Websites)
 
