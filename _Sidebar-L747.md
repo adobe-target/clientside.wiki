@@ -11,3 +11,5 @@
 [A5. Visual Experience Composer and SPA Websites](https://github.com/adobe-target/clientside/wiki/A5.-VEC-and-SPA-Websites)
 
 [A6. Troubleshoot with Adobe Experience Cloud Debugger](https://github.com/adobe-target/clientside/wiki/A6.-Troubleshoot-with-Adobe-Experience-Cloud-Debugger)
+
+[Optional](https://github.com/adobe-target/clientside/wiki/SPA:-Target-and-Launch(Custom-Events))
